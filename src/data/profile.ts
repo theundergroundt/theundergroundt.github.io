@@ -26,6 +26,10 @@ export const skills = [
         name: 'Java',
         desc: '알고리즘 문제 풀이의 주 언어. 객체지향 설계로 상태 머신, 정산 로직 같은 도메인 규칙을 직접 구현할 수 있음',
       },
+      {
+        name: 'Python',
+        desc: 'FastAPI로 OCR 서버와 AI 장기기억 기능을 개발했고, 데이터 전처리와 AI 에이전트 코드 검토에 활용할 수 있음',
+      },
       { name: 'C++', desc: 'ESP32 펌웨어를 작성해 센서 입력과 화면 출력, 서버 통신을 제어할 수 있음' },
     ],
   },
@@ -127,6 +131,7 @@ export const education = [
 ];
 
 export const certifications = [
+  { kind: '자격증', name: '정보처리기사', date: '2026.12' },
   { kind: '자격증', name: 'SQLD', date: '2026.09' },
   { kind: '자격증', name: 'ADsP', date: '2024.09' },
   { kind: '영어', name: 'TOEIC Speaking (IH/150)', date: '2026.02' },
